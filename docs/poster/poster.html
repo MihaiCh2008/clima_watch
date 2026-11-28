@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>ClimaWatch — poster A0</title><style>
+@page { size: 841mm 1189mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; width: 841mm; height: 1189mm; overflow: hidden; position: relative; font: 38pt/1.25 Arial, sans-serif; color: #10222f; }
+header { background: #123f5e; color: #fff; padding: 34mm 40mm 26mm; }
+h1 { font-size: 90pt; line-height: 1.05; margin: 0; }
+header p { margin: 10mm 0 0; font-size: 36pt; }
+.cols { display: flex; gap: 22mm; padding: 22mm 40mm 0; }
+.cols > section { flex: 1; min-width: 0; }
+h2 { font-size: 56pt; color: #123f5e; border-bottom: 3mm solid #2f6f96; margin: 0 0 8mm; padding-bottom: 3mm; }
+p { margin: 0 0 7mm; }
+ul { margin: 0 0 9mm; padding-left: 13mm; }
+svg { width: 100%; height: auto; display: block; margin-bottom: 8mm; }
+table { width: 100%; border-collapse: collapse; font-size: 29pt; margin-bottom: 9mm; }
+th, td { border: 0.7mm solid #10222f; padding: 2mm 3mm; text-align: center; }
+td.l { text-align: left; }
+.verdict { background: #fff2cc; padding: 6mm 8mm; }
+footer { position: absolute; bottom: 0; left: 0; right: 0; background: #123f5e; color: #fff; padding: 12mm 40mm; font-size: 28pt; }
+</style></head><body>
+<header><h1>Can a small model correct a global air-pollution map for Chișinău and București?</h1>
+<p>ClimaWatch · Mihai Chircu (Grade 12) · Liceul Teoretic „Orizont”, filiala Durlești · Supervisor: Azamat Jauysh · III. Information Technology</p></header>
+<div class="cols">
+<section>
+<h2>Question and hypotheses</h2>
+<p>Free global grids are coarse and can miss local PM2.5. Written before any model was run:</p>
+<p class="verdict"><b>H1:</b> boosted trees cut hourly error by at least 22%.<br><b>Partially supported:</b> 20.5% (95% interval 14.5%–26.4%).</p>
+<p class="verdict"><b>H2:</b> at least 18% fewer missed unhealthy-air alerts.<br><b>Not supported:</b> 25.8%, but the interval 0%–48.6% includes zero.</p>
+<h2>Method</h2>
+<ul><li>January to October 2026, hourly data</li><li>Reference: low-cost Sensor.Community sensors</li><li>No sensor value is used as an input</li><li>4 methods, ridge and trees written from scratch</li><li>6-fold blocked cross-validation: 576 city-days, 13,791 hours</li></ul>
+<h2>The app</h2>
+<p>Live air quality for a city, advice by profile, an hour-by-hour planner and a research page, in English, Romanian and Russian.</p>
+<p><b>clima-watch.vercel.app</b></p>
+</section>
+<section>
+<h2>Hourly error (RMSE, µg/m³; lower is better)</h2>
+<svg viewBox="0 0 400 140"><text x="0" y="23" font-size="13">Raw global grid</text><rect x="125" y="6" width="202.8" height="25" fill="#9a9a9a"/><text x="333.8" y="23" font-size="13">6.28</text><text x="0" y="56" font-size="13">Scale + offset</text><rect x="125" y="39" width="178.5" height="25" fill="#7fa7c4"/><text x="309.5" y="56" font-size="13">5.52</text><text x="0" y="89" font-size="13">Ridge regression</text><rect x="125" y="72" width="161.7" height="25" fill="#2f6f96"/><text x="292.7" y="89" font-size="13">5.00</text><text x="0" y="122" font-size="13">Boosted trees</text><rect x="125" y="105" width="161.3" height="25" fill="#123f5e"/><text x="292.3" y="122" font-size="13">4.99</text></svg>
+<h2>Missed unhealthy days (lower is better)</h2>
+<svg viewBox="0 0 400 140"><text x="0" y="23" font-size="13">Raw global grid</text><rect x="125" y="6" width="166.2" height="25" fill="#9a9a9a"/><text x="297.2" y="23" font-size="13">63%</text><text x="0" y="56" font-size="13">Scale + offset</text><rect x="125" y="39" width="192.9" height="25" fill="#7fa7c4"/><text x="323.9" y="56" font-size="13">74%</text><text x="0" y="89" font-size="13">Ridge regression</text><rect x="125" y="72" width="176.7" height="25" fill="#2f6f96"/><text x="307.7" y="89" font-size="13">67%</text><text x="0" y="122" font-size="13">Boosted trees</text><rect x="125" y="105" width="123.1" height="25" fill="#123f5e"/><text x="254.1" y="122" font-size="13">47%</text></svg>
+<h2>Confusion matrices, daily alerts ≥ 15 µg/m³</h2>
+<table><tr><th>Method</th><th>Hit</th><th>False</th><th>Missed</th><th>Quiet</th><th>F1</th></tr><tr><td class="l">Raw global grid</td><td>18</td><td>25</td><td>31</td><td>502</td><td>0.39</td></tr><tr><td class="l">Scale + offset</td><td>13</td><td>9</td><td>36</td><td>518</td><td>0.37</td></tr><tr><td class="l">Ridge regression</td><td>16</td><td>11</td><td>33</td><td>516</td><td>0.42</td></tr><tr><td class="l">Boosted trees</td><td>26</td><td>25</td><td>23</td><td>502</td><td>0.52</td></tr></table>
+<h2>What it means</h2>
+<ul><li>A simple ridge model is as accurate as trees and much cheaper</li><li>In the model, caching cuts data calls by 80% at 10,000 users</li><li>The modelled health savings are small</li></ul>
+<h2>Limits</h2>
+<ul><li>Tests calibration, not real forecasts</li><li>Low-cost sensors; only 49 unhealthy days</li><li>No user or field test yet</li></ul>
+</section>
+</div>
+<footer>AI used: Claude Code (Anthropic); disclosed in the README. Data: Sensor.Community, OpenWeatherMap, ERA5 via Open-Meteo. Code: github.com/MihaiCh2008/clima_watch (MIT).</footer>
+</body></html>
