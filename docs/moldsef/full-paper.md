@@ -106,7 +106,7 @@ A React app in English, Romanian and Russian: live air quality, profile-based ad
 
 No archive of past forecasts, so this tests calibration and not forecast skill. Low-cost sensors, not regulatory stations. Two cities, ten months, few unhealthy days. No formal user test or field test has been done. Effect sizes and costs from the cited studies came from abstracts and still need checking in the full texts.
 
-**Informal peer check.** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of Liceul Teoretic „Orizont”, filiala Durlești, who are authors of the other projects in the group. The date, tasks, notes and measurements were not recorded, so no results are claimed. This is not a formal usability test.
+**Informal peer check.** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of Liceul Teoretic „Orizont”, filiala Durlești, who are authors of the other projects in the group. The date, tasks, notes and measurements were not recorded, so no results are claimed. This is not a formal usability test. A protocol with blank record sheets for such a test is prepared in docs/USABILITY_TEST.md; it has not been run.
 
 ## 9. Responsible AI and privacy
 

@@ -16,6 +16,7 @@
 | #6 2026-11-05 | Economic model | Calls counted from the code; cache lengths changed | Cost and health model | 80.1% fewer calls at 10,000 users, not the 95% that had been suggested. Health effect small | Documents | |
 | #7 2026-11-05 | Competition documents | Annex generator, Research page, tests | Abstract and logbook | Abstract 2 pages; annex 1 page | Author's checks | |
 | #8 2026-11-27 | Adapt to the new track guide | PDF builder, poster generator | Template A headings; research plan, full paper, this table, pitch in English and Romanian | No new experiment was run; results unchanged | Fill in blanks; supervisor review; user test | |
+| #9 2026-11-28 | Prepare a real usability and classroom test | — | Test kit with five tasks, questionnaire and blank record sheets | Not run yet; no results | Supervisor approval; run the test and log it that day | |
 
 **Informal peer check (not a formal test).** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of Liceul Teoretic „Orizont”, filiala Durlești, who are authors of the other projects in the group. The date, tasks, notes and measurements were not recorded, so no results are claimed.
 

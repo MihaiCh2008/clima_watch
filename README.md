@@ -285,6 +285,8 @@ Those monitors measure one spot directly, which ClimaWatch does not; the compari
 
 The working hours are an estimate reported on 28 November 2026; they were not timed.
 
+**Testing with people.** A formal usability and classroom test **has not been run yet**. The [test kit](docs/USABILITY_TEST.md) has the tasks, the questionnaire and blank record sheets.
+
 ### Where everything is
 
 | File | What it is |
