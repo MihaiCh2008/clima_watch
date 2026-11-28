@@ -82,9 +82,9 @@ The trees did not beat the linear model overall and were less stable on unseen m
 | Hosting (Vercel) and code storage (GitHub): nothing paid | US$0 |
 | Data (OpenWeatherMap free tier, Sensor.Community, ERA5 through Open-Meteo) | no fee paid |
 | Software libraries | open source |
-| Working hours (not priced) | __________ |
+| Working hours (not priced) | About 17 hours (estimate) |
 
-Working hours were not recorded as a total; that row is for the author to fill in. This is not a full economic cost.
+The working hours are an estimate reported on 28 November 2026; they were not timed. This is not a full economic cost.
 
 ### 6.1 Running cost
 

@@ -281,9 +281,9 @@ Those monitors measure one spot directly, which ClimaWatch does not; the compari
 | AI assistant: Claude Pro, paid by the author (as reported) | US$24 |
 | Hosting (Vercel) and code storage (GitHub): nothing paid | US$0 |
 | Data and software libraries | no fee paid |
-| Working hours (not priced) | __________ |
+| Working hours (not priced) | About 17 hours (estimate) |
 
-Working hours were not recorded as a total; that row is for the author to fill in.
+The working hours are an estimate reported on 28 November 2026; they were not timed.
 
 ### Where everything is
 
