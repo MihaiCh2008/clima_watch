@@ -17,4 +17,6 @@
 | #7 2026-11-05 | Competition documents | Annex generator, Research page, tests | Abstract and logbook | Abstract 2 pages; annex 1 page | Author's checks | |
 | #8 2026-11-27 | Adapt to the new track guide | PDF builder, poster generator | Template A headings; research plan, full paper, this table, pitch in English and Romanian | No new experiment was run; results unchanged | Fill in blanks; supervisor review; user test | |
 
-**Not done yet:** user usability test, field test, and the author's checks listed in section C of `logbook.md`.
+**Informal peer check (not a formal test).** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of Liceul Teoretic „Orizont”, filiala Durlești, who are authors of the other projects in the group. The date, tasks, notes and measurements were not recorded, so no results are claimed.
+
+**Not done yet:** formal usability test with recorded results, field test, and the author's checks listed in section C of `logbook.md`.

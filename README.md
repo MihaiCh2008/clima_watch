@@ -278,10 +278,12 @@ Those monitors measure one spot directly, which ClimaWatch does not; the compari
 
 | Item | Cost |
 |---|---|
-| AI assistant (paid plan) | __________ |
-| Hosting plan | __________ |
+| AI assistant: Claude Pro, paid by the author (as reported) | US$24 |
+| Hosting (Vercel) and code storage (GitHub): nothing paid | US$0 |
 | Data and software libraries | no fee paid |
 | Working hours (not priced) | __________ |
+
+Working hours were not recorded as a total; that row is for the author to fill in.
 
 ### Where everything is
 

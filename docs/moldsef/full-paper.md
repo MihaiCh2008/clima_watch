@@ -78,13 +78,13 @@ The trees did not beat the linear model overall and were less stable on unseen m
 
 | Item | Cost |
 |---|---|
-| AI assistant (paid plan) | __________ |
-| Hosting (Vercel plan used) | __________ |
+| AI assistant: Claude Pro, paid by the author (as reported) | US$24 |
+| Hosting (Vercel) and code storage (GitHub): nothing paid | US$0 |
 | Data (OpenWeatherMap free tier, Sensor.Community, ERA5 through Open-Meteo) | no fee paid |
 | Software libraries | open source |
 | Working hours (not priced) | __________ |
 
-The blank rows are for the author to fill in. This is not a full economic cost.
+Working hours were not recorded as a total; that row is for the author to fill in. This is not a full economic cost.
 
 ### 6.1 Running cost
 
@@ -104,7 +104,9 @@ A React app in English, Romanian and Russian: live air quality, profile-based ad
 
 ## 8. Limitations
 
-No archive of past forecasts, so this tests calibration and not forecast skill. Low-cost sensors, not regulatory stations. Two cities, ten months, few unhealthy days. No user study and no field test with people has been done. Effect sizes and costs from the cited studies came from abstracts and still need checking in the full texts.
+No archive of past forecasts, so this tests calibration and not forecast skill. Low-cost sensors, not regulatory stations. Two cities, ten months, few unhealthy days. No formal user test or field test has been done. Effect sizes and costs from the cited studies came from abstracts and still need checking in the full texts.
+
+**Informal peer check.** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of Liceul Teoretic „Orizont”, filiala Durlești, who are authors of the other projects in the group. The date, tasks, notes and measurements were not recorded, so no results are claimed. This is not a formal usability test.
 
 ## 9. Responsible AI and privacy
 
